@@ -1,11 +1,5 @@
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  min-width: 320px;
-  background: #ffffff;
-  color: #222222;
-  font-family: Arial, sans-serif;
-}
+* { box-sizing: border-box; }
+html { min-width: 320px; background: #101713; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button { font: inherit; }
+button:focus-visible, a:focus-visible { outline: 2px solid #dfc27f; outline-offset: 3px; }
